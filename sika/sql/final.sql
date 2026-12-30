@@ -1,0 +1,3 @@
+CREATE TABLE dosen (nidn VARCHAR(20) PRIMARY KEY, nama VARCHAR(100) NOT NULL,
+ email VARCHAR(120) NOT NULL UNIQUE) ENGINE=InnoDB;
+INSERT INTO dosen VALUES ('0800000001','Dosen Contoh','dosen@sika.test');
